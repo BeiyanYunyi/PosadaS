@@ -10,7 +10,7 @@
     "build": "next build",
     "start": "next start"
   },
-  "packageManager": "pnpm@12.18.0",
+  "packageManager": "pnpm@12.30.1",
   "dependencies": {
     "@pandacss/dev": "^2.5.0",
     "@pandacss/preset-base": "^2.5.0",
